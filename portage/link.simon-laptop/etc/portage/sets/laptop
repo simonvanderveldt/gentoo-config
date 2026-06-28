@@ -1,1 +1,3 @@
+media-libs/libva-intel-media-driver
 sys-firmware/sof-firmware
+x11-apps/igt-gpu-tools
